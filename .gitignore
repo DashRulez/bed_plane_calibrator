@@ -1,0 +1,24 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local printer configs (never push other users' machine configs by accident)
+printer.cfg
+printer-*.cfg
+*.bak
+
+# Local logs
+*.log
